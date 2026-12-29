@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aymangamal74.github.io/ayman-gamal-portfolio/sitemap.xml
