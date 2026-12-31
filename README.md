@@ -14,6 +14,7 @@ Personal portfolio site for **Ayman Gamal**, Data Analyst based in Riyadh, Saudi
 - **Selected work** — six project cards, each linking to its GitHub repository; the first card is the *Data Professional Survey Breakdown* dashboard, with a **Live report** link to Microsoft Fabric.
 - **Data modeling showcase** — features the *Shipments Data Modeling* Power BI project (23-sheet Excel workbook → documented star schema).
 - **Live Fabric report** — the *Data Professional Survey Breakdown* card opens the interactive dashboard published in Microsoft Fabric.
+- **Linked credential** — the DataCamp Data Analyst Career Track fact in the About section links to the [certificate](https://www.datacamp.com/completed/statement-of-accomplishment/track/bc4e654c100ba288bd2d524f544de3f71689c537).
 - **SEO & social sharing** — Open Graph and Twitter card metadata plus a custom 1200×630 social preview image (`og-image.png`).
 - **Structured data** — `schema.org` `Person` JSON-LD for search engines.
 - **Accessibility** — skip-to-content link, focus styles, semantic landmarks and descriptive `aria-label`/`alt` text.
@@ -29,7 +30,7 @@ Personal portfolio site for **Ayman Gamal**, Data Analyst based in Riyadh, Saudi
 | 01 / Selected Work | Six projects: Data Professional Survey Breakdown (live in Fabric), Home Finder, Shipments Data Modeling, Personal Finance Database, Movie Correlation, AI & ML Companies in Egypt |
 | 02 / Experience | Data Analyst and Data Analyst Intern roles plus IT administration during military service |
 | 03 / Toolkit | Programming, Data Analysis, Visualization, Data Modeling, Data Preparation, Workflow |
-| About | Short bio and quick facts (education, GPA, DataCamp track, languages) |
+| About | Short bio and quick facts (education, GPA, DataCamp Data Analyst Career Track linked to its certificate, languages) |
 | 04 / Contact | Email, phone, WhatsApp, LinkedIn, GitHub and a downloadable portfolio QR code |
 
 ---
