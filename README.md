@@ -11,8 +11,9 @@ Personal portfolio site for **Ayman Gamal**, Data Analyst based in Riyadh, Saudi
 ## Highlights
 
 - **Modern, responsive one-page design** — custom layout that works on desktop, tablet and mobile, with reduced-motion support.
-- **Selected work** — six project cards, each linking to its GitHub repository.
+- **Selected work** — six project cards, each linking to its GitHub repository; the first card is the *Data Professional Survey Breakdown* dashboard, with a **Live report** link to Microsoft Fabric.
 - **Data modeling showcase** — features the *Shipments Data Modeling* Power BI project (23-sheet Excel workbook → documented star schema).
+- **Live Fabric report** — the *Data Professional Survey Breakdown* card opens the interactive dashboard published in Microsoft Fabric.
 - **SEO & social sharing** — Open Graph and Twitter card metadata plus a custom 1200×630 social preview image (`og-image.png`).
 - **Structured data** — `schema.org` `Person` JSON-LD for search engines.
 - **Accessibility** — skip-to-content link, focus styles, semantic landmarks and descriptive `aria-label`/`alt` text.
@@ -25,7 +26,7 @@ Personal portfolio site for **Ayman Gamal**, Data Analyst based in Riyadh, Saudi
 | Section | What it shows |
 |---|---|
 | Hero | Introduction, portrait, key skills strip and an illustrative analytics card |
-| 01 / Selected Work | Six projects: Home Finder, Shipments Data Modeling, Personal Finance Database, Movie Correlation, Data Professional Survey, AI & ML Companies in Egypt |
+| 01 / Selected Work | Six projects: Data Professional Survey Breakdown (live in Fabric), Home Finder, Shipments Data Modeling, Personal Finance Database, Movie Correlation, AI & ML Companies in Egypt |
 | 02 / Experience | Data Analyst and Data Analyst Intern roles plus IT administration during military service |
 | 03 / Toolkit | Programming, Data Analysis, Visualization, Data Modeling, Data Preparation, Workflow |
 | About | Short bio and quick facts (education, GPA, DataCamp track, languages) |
@@ -35,13 +36,13 @@ Personal portfolio site for **Ayman Gamal**, Data Analyst based in Riyadh, Saudi
 
 ## Featured Projects
 
-| # | Project | Focus | Repository |
+| # | Project | Focus | Links |
 |---:|---|---|---|
-| 01 | Home Finder — House Price Analysis | Machine learning · Python, Pandas, scikit-learn, Seaborn | [Home-Finder-Data](https://github.com/aymangamal74/Home-Finder-Data) |
-| 02 | Shipments Data Modeling — Power BI Star Schema | Data modeling · Power BI, Power Query, DAX, RLS | [Shipments-Data-Modeling](https://github.com/aymangamal74/Shipments-Data-Modeling) |
-| 03 | Personal Finance Management Database | Database design · SQL, SQLite, triggers | [SQL-CS50](https://github.com/aymangamal74/SQL-CS50) |
-| 04 | Movie Data Correlation Analysis | Exploratory analysis · Python, Pandas, Matplotlib | [Correlation in Python](https://github.com/aymangamal74/Projects/tree/main/Correlation%20in%20Python) |
-| 05 | Data Professional Survey Breakdown | Business intelligence · Power BI, DAX | [Power-BI](https://github.com/aymangamal74/Power-BI) |
+| 01 | Data Professional Survey Breakdown | Business intelligence · Power BI, Microsoft Fabric, DAX | [Live report](https://app.fabric.microsoft.com/links/GjOjpqMXIp?ctid=19fe7ed7-01ca-4ae6-9cb4-3d75b5264420&pbi_source=linkShare) · [Power-BI](https://github.com/aymangamal74/Power-BI) |
+| 02 | Home Finder — House Price Analysis | Machine learning · Python, Pandas, scikit-learn, Seaborn | [Home-Finder-Data](https://github.com/aymangamal74/Home-Finder-Data) |
+| 03 | Shipments Data Modeling — Power BI Star Schema | Data modeling · Power BI, Power Query, DAX, RLS | [Shipments-Data-Modeling](https://github.com/aymangamal74/Shipments-Data-Modeling) |
+| 04 | Personal Finance Management Database | Database design · SQL, SQLite, triggers | [SQL-CS50](https://github.com/aymangamal74/SQL-CS50) |
+| 05 | Movie Data Correlation Analysis | Exploratory analysis · Python, Pandas, Matplotlib | [Correlation in Python](https://github.com/aymangamal74/Projects/tree/main/Correlation%20in%20Python) |
 | 06 | AI & ML Driven Companies in Egypt | Data research · curation and organization | [AI-ML-Driven-Companies-In-Egypt](https://github.com/aymangamal74/AI-ML-Driven-Companies-In-Egypt) |
 
 ---
@@ -98,7 +99,7 @@ To publish manually, go to **Actions → Deploy portfolio to GitHub Pages → Ru
 
 ## Updating Content
 
-- **Add or edit a project** — duplicate an `<article class="project fade">` block in `index.html`, update the link, number, category, title, description and tags. The card tints cycle via `.project:nth-child(n)` in the inline CSS; add a new rule if you go beyond six cards.
+- **Add or edit a project** — duplicate an `<article class="project fade">` block in `index.html`, update the link, number, category, title, description and tags. The card tints cycle via `.project:nth-child(n)` in the inline CSS; add a new rule if you go beyond six cards. For a secondary link inside a card (like the Fabric **Live report** pill), use `<a class="project-live">` — it sits above the full-card overlay via `z-index` and `pointer-events:auto`.
 - **Update the social preview** — replace `og-image.png` (1200×630) and keep the `og:image` / `twitter:image` URLs in `<head>` pointing to it.
 - **Update contact details or links** — edit the contact section and the JSON-LD block in `<head>` so search metadata stays in sync.
 - **Regenerate the QR code** — replace `portfolio-qr.png` if the site URL ever changes.
